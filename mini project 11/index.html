@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mini project day 11</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <h1>Stopwatch</h1>
+    <div id="timer">00:00:00</div>
+    <div class="timer">
+        <button id="start">Start</button>
+        <button id="stop">Stop</button>
+        <button id="reset">Reset</button>
+    </div>
+     <h1>📝 Notes App</h1>
+
+  <div class="note-input">
+    <textarea id="noteText" placeholder="Write your note here..."></textarea>
+    <button id="addNoteBtn">Add Note</button>
+  </div>
+
+  <div class="notes-container" id="notesContainer"></div>
+   <h1>📝 To-Do List</h1>
+
+  <div class="todo-container">
+    <div class="input-section">
+      <input type="text" id="taskInput" placeholder="Enter a new task...">
+      <button id="addBtn">Add</button>
+    </div>
+    <ul id="taskList"></ul>
+  </div>
+  <h2>Feedback</h2>
+  <div class="survey-container">
+    <h2>Feedback Survey</h2>
+    <form id="surveyForm">
+      <label for="name">Name:</label>
+      <input type="text" id="name" required>
+
+      <label for="age">Age:</label>
+      <input type="number" id="age" required>
+
+      <label for="rating">Rating (1–5):</label>
+      <select id="rating" required>
+        <option value="">Select</option>
+        <option value="1">1 - Poor</option>
+        <option value="2">2</option>
+        <option value="3">3 - Average</option>
+        <option value="4">4</option>
+        <option value="5">5 - Excellent</option>
+      </select>
+
+      <label for="comments">Comments:</label>
+      <textarea id="comments" rows="3" placeholder="Your feedback..."></textarea>
+
+      <button type="submit">Submit</button>
+      <div class="message" id="message"></div>
+    </form>
+  </div>
+  <div class="container">
+    <h2>🛍️ Add to Cart with Search</h2>
+
+    <!-- Search Box -->
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search for a product...">
+    </div>
+
+    <!-- Product List -->
+    <div class="products">
+      <h3>Available Products</h3>
+      <div id="productList" class="product-list"></div>
+    </div>
+
+    <!-- Cart Section -->
+    <div class="cart">
+      <h3>Your Cart</h3>
+      <div id="cartList" class="cart-list"></div>
+      <p class="cart-total" id="cartTotal">Total: ₹0</p>
+      <button class="clear-btn" id="clearCart">Clear Cart</button>
+    </div>
+  </div>
+  <div class="tracker-container">
+    <h2>💰 Expense Tracker</h2>
+
+    <label for="expenseName">Expense Name:</label>
+    <input type="text" id="expenseName" placeholder="e.g., Groceries">
+
+    <label for="expenseAmount">Amount (₹):</label>
+    <input type="number" id="expenseAmount" placeholder="e.g., 500">
+
+    <button id="addExpenseBtn">Add Expense</button>
+
+    <ul id="expenseList"></ul>
+
+    <p class="total" id="totalAmount">Total: ₹0</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
